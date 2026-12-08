@@ -2,31 +2,31 @@
   "model": {
     "company": "Oracle Corporation",
     "ticker": "ORCL",
-    "valuation_date": "2026-12-04",
-    "spot": 97.52,
+    "valuation_date": "2026-12-08",
+    "spot": 97.18,
     "strike": 100.0,
-    "maturity_years": 1.035616,
+    "maturity_years": 1.024658,
     "risk_free_rate": 0.04863,
-    "dividend_yield": 0.0205,
+    "dividend_yield": 0.0206,
     "volatility": 0.75,
     "volatility_type": "implied",
     "option_type": "call",
     "exercise_style": "american",
     "lattice_steps": 500,
-    "market_bid": 25.24,
-    "market_ask": 26.8,
-    "dcf_value": 166.97,
+    "market_bid": 25.6,
+    "market_ask": 26.65,
+    "dcf_value": 167.24,
     "comps_value": 137.27,
     "expiration_date": "2027-12-17",
-    "quote_date": "2026-12-04",
+    "quote_date": "2026-12-08",
     "contract_multiplier": 100,
-    "implied_vol_quote": NaN,
-    "volume": NaN,
-    "open_interest": NaN,
-    "quote_status": "PLACEHOLDER",
+    "implied_vol_quote": "not_provided",
+    "volume": 108,
+    "open_interest": 551,
+    "quote_status": "VERIFIED_YAHOO_DELAYED_2026-12-08_3:47PM",
     "shares_diluted_m": 3069.1,
     "net_debt_m": 124295,
-    "market_mid": 26.02
+    "market_mid": 26.125
   },
   "analyst_targets": [
     400.0,
@@ -52,9 +52,9 @@
     "max": 400.0
   },
   "valuation": {
-    "Current market": 97.52,
+    "Current market": 97.18,
     "Comparable companies": 137.27,
-    "Student DCF": 166.97,
+    "Student DCF": 167.24,
     "Analyst median": 240.0
   },
   "states": [
@@ -99,58 +99,58 @@
       "weighted_payoff": 25.49999999999999
     }
   ],
-  "valuation_weighted_expected_payoff": 136.54710552767537,
+  "valuation_weighted_expected_payoff": 136.6198891698598,
   "belief_decomposition": {
     "weight_zero_payoff": -2.220446049250313e-16,
     "weight_positive_payoff": 1.0000000000000002,
     "weighted_terminal_payoff": 143.6,
-    "discount_factor": 0.9508851359865974
+    "discount_factor": 0.9513919858625335
   },
   "distribution_comparison": {
     "analyst_log_dispersion": 0.3532771816249569,
-    "crr_horizon_volatility": 0.7632391499392573,
+    "crr_horizon_volatility": 0.7591904405351796,
     "message": "Analyst targets are narrower than the volatility input used by CRR."
   },
   "lattice": {
-    "price": 28.56095202434638,
-    "u": 1.0347223112886401,
-    "d": 0.9664428698310399,
-    "p_star": 0.4923208934472597,
-    "dt": 0.002071232
+    "price": 28.1916614584588,
+    "u": 1.034534977506617,
+    "d": 0.9666178734818116,
+    "p_star": 0.4923586035602639,
+    "dt": 0.0020493160000000002
   },
   "validation": {
     "valid_risk_neutral_probability": true,
     "inside_theoretical_bounds": true,
     "put_call_parity_pass": true,
     "convergence_pass": true,
-    "parity_residual": -5.211830966800335e-12,
-    "convergence_gap": -0.0018062797081128679
+    "parity_residual": -4.423128530106624e-12,
+    "convergence_gap": -0.005126794160215553
   },
   "convergence": [
     {
       "steps": 25,
-      "price": 28.756681495364194
+      "price": 28.381344897949372
     },
     {
       "steps": 50,
-      "price": 28.483647215053104
+      "price": 28.127926679062536
     },
     {
       "steps": 100,
-      "price": 28.517720223933054
+      "price": 28.156509209451993
     },
     {
       "steps": 200,
-      "price": 28.52715883960449
+      "price": 28.162141325033563
     },
     {
       "steps": 500,
-      "price": 28.525352559896376
+      "price": 28.157014530873347
     }
   ],
   "comparison": {
-    "Analyst-scenario discounted expected payoff": 136.54710552767537,
-    "CRR risk-neutral lattice value": 28.56095202434638,
-    "Observed market midpoint": 26.02
+    "Analyst-scenario discounted expected payoff": 136.6198891698598,
+    "CRR risk-neutral lattice value": 28.1916614584588,
+    "Observed market midpoint": 26.125
   }
 }

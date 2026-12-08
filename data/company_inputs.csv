@@ -1,2 +1,2 @@
 company,ticker,valuation_date,spot,strike,maturity_years,risk_free_rate,dividend_yield,volatility,volatility_type,option_type,exercise_style,lattice_steps,market_bid,market_ask,dcf_value,comps_value,expiration_date,quote_date,contract_multiplier,implied_vol_quote,volume,open_interest,quote_status,shares_diluted_m,net_debt_m
-Oracle Corporation,ORCL,2026-12-04,97.52,100.0,1.035616,0.04863,0.0205,0.75,implied,call,american,500,25.24,26.8,166.97,137.27,2027-12-17,2026-12-04,100,not_provided,not_provided,not_provided,PLACEHOLDER,3069.1,124295
+Oracle Corporation,ORCL,2026-12-08,97.18,100.0,1.024658,0.04863,0.0206,0.75,implied,call,american,500,25.6,26.65,167.24,137.27,2027-12-17,2026-12-08,100,not_provided,108,551,VERIFIED_YAHOO_DELAYED_2026-12-08_3:47PM,3069.1,124295

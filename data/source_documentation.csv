@@ -1,15 +1,15 @@
 input_name,value,observation_date,source,method_or_note
-Spot price,97.52,2026-12-04,NYSE close via journalarta.com / fool.com / weissratings.com,Closing price; three pages agree (one shows 97.50). Dec 7 close not found.
-Selected option,"ORCL 2027-12-17 $100 call, American, x100",2026-12-04,Chosen by analyst/assistant,NOT verified as listed. Confirm in IBKR.
-Market bid / ask,25.24 / 26.80,2026-12-04,PLACEHOLDER - synthetic,No option chain was retrievable. Built from a 68% volatility CRR midpoint with +/-3% half-spread. REPLACE with IBKR quote and set quote_status to VERIFIED.
-Implied vol / volume / open interest,blank,2026-12-04,Not retrievable,"Enter from IBKR. Context only: 30d IV 87.1%, HV 81.0% (optioncharts.io 2026-12-04)."
-Maturity (years),1.035616,2026-12-04,Computed,Calendar days to 2027-12-17 divided by 365 (379/365).
+Spot price,97.18,2026-12-08,"Yahoo Finance ORCL quote, close 4:03 PM EST","Closing price. Option quote was taken at 3:47 PM the same day, so a small intraday mismatch is possible."
+Selected option,"ORCL 2027-12-17 $100 call, American, x100",2026-12-08,"Yahoo Finance (delayed OPR quote), ORCL271217C00100000","Verified as listed: ORCL Dec 2027 100 call, expires 2027-12-17, x100."
+Market bid / ask,25.60 / 26.65,2026-12-08,"Yahoo Finance delayed quote, 3:47 PM EST","Last 26.40, previous close 23.85, day range 24.50-26.60. Real quote; delayed, not executable."
+Implied vol / volume / open interest,not shown / 108 / 551,2026-12-08,"Yahoo Finance; Market Chameleon (Dec 17 2027 ATM IV 68.2%, 2026-12-07)",Contract IV not captured. CRR-implied vol of the midpoint is computed in the notebook.
+Maturity (years),1.035616,2026-12-08,Computed,Calendar days to 2027-12-17 divided by 365 (374/365).
 Risk-free rate,0.04863,2026-12-04,Market Briefs (2y UST 4.863%),PROXY for ~1.04y; replace with 1y CMT from Treasury.gov.
-Dividend yield,0.0205,2026-12-04,Oracle $0.50 quarterly dividend,Continuous yield: 2.00 / 97.52.
+Dividend yield,0.0205,2026-12-08,Oracle $0.50 quarterly dividend,Continuous yield: 2.00 / 97.18.
 Volatility,0.75,2026-12-04,optioncharts.io; unusualwhales.com,"Judgment: 30d IV ~87%, HV 81%; haircut for 1y term and post-earnings decay. Earnings (reported 2026-12-14, unconfirmed) fall inside option life."
-DCF value per diluted share,166.97,2026-12-08,Reconstruction in data/dcf_assumptions.csv,NOT the prior-assignment DCF (unavailable). Replace dcf_value with your own and keep the note.
+DCF value per diluted share,167.24,2026-12-08,Reconstruction in data/dcf_assumptions.csv,NOT the prior-assignment DCF (unavailable). Replace dcf_value with your own and keep the note.
 Comparable value per share,137.27,2026-09-30,Siblis Research US software median EV/EBITDA 19.0x,"19.0x x FY26 EBITDA (20,606 + 8,109 D&A) minus net debt 124,295 over 3,069.1M diluted shares. Broad-universe median, not hand-picked peers."
 Shares (diluted),3069.1,2026-09-07,"Oracle 10-Q cover count 3,023.736M x 1.015",1.5% dilution is an assumption; $20B ATM equity program not modeled.
 Net debt (USD m),124295,2026-05-31,"stockanalysis.com FY2026: debt 156,189; cash 31,894",Leases and mandatory convertible preferred not adjusted.
-Analyst targets,13 targets,2026-07-20 to 2026-11-13,Marketscreener / Investing.com / Yahoo headlines,"All 12-month horizon; all pre-date the Dec 4 selloff. Consensus (42 analysts): mean 236.18, high 400, low 110 (marketscreener 2026-12-02)."
+Analyst targets,13 targets,2026-07-20 to 2026-11-13,Marketscreener / Investing.com / Yahoo headlines,"All 12-month horizon; all dated before the valuation date. Consensus (42 analysts): mean 236.18, high 400, low 110 (marketscreener 2026-12-02)."
 Lattice steps,500,2026-12-08,Analyst choice,Convergence shown at 25/50/100/200/500.
