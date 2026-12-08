@@ -1,6 +1,0 @@
-state,quantile,terminal_price,weight,payoff,weighted_payoff
-Severe Bear,5,131.0,0.1,31.0,3.1
-Bear,25,205.0,0.2,105.0,21.0
-Base,50,240.0,0.4,140.0,56.0
-Bull,75,290.0,0.2,190.0,38.0
-Tail,95,354.9999999999999,0.1,254.9999999999999,25.49999999999999

@@ -1,15 +1,15 @@
-input,value,observation_date,source,method_note
-spot_price,97.52,2026-12-04,NYSE close via journalarta.com / fool.com / weissratings.com,Three independent pages agree on 97.52 (one reports 97.50). Dec 7 close not found.
-shares_outstanding_m,3023.736,2026-09-07,Oracle 10-Q (cited by fourweekmba.com),Basic outstanding; dilution_factor 1.015 is an assumption. $20B ATM equity program in FY27 not modeled.
-total_debt_m / cash_investments_m,156189 / 31894,2026-05-31,stockanalysis.com FY2026 balance sheet,Net debt 124.3B. Debt likely higher since FY26 (financing plans); leases and mandatory convertible preferred not adjusted.
-FY26 revenue / op income,67357 / 20606,2026-05-31,Oracle Q4 FY26 press release; stockanalysis.com,GAAP
-FY26 D&A / capex,8109 / 55663,2026-05-31,stockanalysis.com cash flow statement,FCF -23.7B matches Oracle press release
-DCF forecast paths,see company_inputs.csv,2026-12-08,Analyst assumptions,Not from filings. Replace with the assumptions from your original DCF.
-comps multiples,19.0x EV/EBITDA; 3.9x EV/Sales,2026-09-30,Siblis Research US software medians,Median of broad universe not hand-picked peers; Oracle capex intensity and leverage differ.
-analyst targets,13 targets,2026-07-20 to 2026-11-13,Marketscreener / Investing.com / Yahoo headlines,"Individual targets pre-date the Dec 4 selloff. Consensus avg 236.18 (42 analysts), high 400, low 110 (marketscreener 2026-12-02)."
-risk_free_rate,0.04863,2026-12-04,Market Briefs (2y UST 4.863%),Proxy; 1y CMT not retrieved. 10y was 5.066%.
-dividend_yield,0.0205,2026-12-04,Oracle $0.50 quarterly dividend,2.00 / 97.52
-model_volatility,0.75,2026-12-04,optioncharts.io (30d IV 87.1%; HV 81.0%); unusualwhales (IV 75%),Judgment call. Earnings 2026-12-14 sit inside the option life.
-option contract,ORCL 2027-12-17 100 call,2026-12-04,Selected by analyst,NOT verified as listed. Bid/ask/IV/volume/OI are NOT retrieved: web sources returned no chain.
-treasury / macro,n/a,2026-12-04,briefs.co,Fed hike odds ~91.5% for Dec 9 meeting (market pricing).
-earnings_date,2026-12-14 (unconfirmed),2026-12-01,247wallst.com; apexvol.com (Dec 14); benzinga/yahoo list Dec 9-10,Conflicting dates; earnings fall inside the option life so the 30d IV of ~87% includes the event.
+input_name,value,observation_date,source,method_or_note
+Spot price,97.52,2026-12-04,NYSE close via journalarta.com / fool.com / weissratings.com,Closing price; three pages agree (one shows 97.50). Dec 7 close not found.
+Selected option,"ORCL 2027-12-17 $100 call, American, x100",2026-12-04,Chosen by analyst/assistant,NOT verified as listed. Confirm in IBKR.
+Market bid / ask,25.24 / 26.80,2026-12-04,PLACEHOLDER - synthetic,No option chain was retrievable. Built from a 68% volatility CRR midpoint with +/-3% half-spread. REPLACE with IBKR quote and set quote_status to VERIFIED.
+Implied vol / volume / open interest,blank,2026-12-04,Not retrievable,"Enter from IBKR. Context only: 30d IV 87.1%, HV 81.0% (optioncharts.io 2026-12-04)."
+Maturity (years),1.035616,2026-12-04,Computed,Calendar days to 2027-12-17 divided by 365 (379/365).
+Risk-free rate,0.04863,2026-12-04,Market Briefs (2y UST 4.863%),PROXY for ~1.04y; replace with 1y CMT from Treasury.gov.
+Dividend yield,0.0205,2026-12-04,Oracle $0.50 quarterly dividend,Continuous yield: 2.00 / 97.52.
+Volatility,0.75,2026-12-04,optioncharts.io; unusualwhales.com,"Judgment: 30d IV ~87%, HV 81%; haircut for 1y term and post-earnings decay. Earnings (reported 2026-12-14, unconfirmed) fall inside option life."
+DCF value per diluted share,166.97,2026-12-08,Reconstruction in data/dcf_assumptions.csv,NOT the prior-assignment DCF (unavailable). Replace dcf_value with your own and keep the note.
+Comparable value per share,137.27,2026-09-30,Siblis Research US software median EV/EBITDA 19.0x,"19.0x x FY26 EBITDA (20,606 + 8,109 D&A) minus net debt 124,295 over 3,069.1M diluted shares. Broad-universe median, not hand-picked peers."
+Shares (diluted),3069.1,2026-09-07,"Oracle 10-Q cover count 3,023.736M x 1.015",1.5% dilution is an assumption; $20B ATM equity program not modeled.
+Net debt (USD m),124295,2026-05-31,"stockanalysis.com FY2026: debt 156,189; cash 31,894",Leases and mandatory convertible preferred not adjusted.
+Analyst targets,13 targets,2026-07-20 to 2026-11-13,Marketscreener / Investing.com / Yahoo headlines,"All 12-month horizon; all pre-date the Dec 4 selloff. Consensus (42 analysts): mean 236.18, high 400, low 110 (marketscreener 2026-12-02)."
+Lattice steps,500,2026-12-08,Analyst choice,Convergence shown at 25/50/100/200/500.

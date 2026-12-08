@@ -1,11 +1,5 @@
-# AI-Use Disclosure
+# AI Use Disclosure
 
-**Tool:** Claude (Anthropic), used as a coding and research assistant.
+Claude (Anthropic) was used to write the Part II code, assemble the CSV inputs from public sources, build the dashboard Greek section and draft the memo and documentation. The course template notebook and its validation tests were not modified.
 
-**How it was used:** Searched public web pages for the stock price, analyst targets, Treasury yields, volatility context and FY26 financials; wrote the Python notebook, Greek formulas, finite-difference validation, Plotly dashboard and draft memo; ran the notebook.
-
-**How the output was verified:** Notebook executes top to bottom without errors; analytic Greeks match central finite differences on the same formula to under 0.03%; a European CRR lattice reproduces the analytic Greeks, isolating the American-lattice rho gap as early-exercise optionality; put-call parity and bound checks pass; memo numbers are generated from model variables, not typed.
-
-**Not verified / limitations disclosed:** option bid/ask/IV/volume/OI (not retrievable; placeholder used), the 1-year risk-free rate (2-year proxy), diluted share count (1.5% dilution assumed), DCF assumptions (reconstruction), analyst-target dates inferred from headline pages.
-
-**What the student must do before submitting:** replace the placeholder quote with real IBKR data, confirm the contract is listed, substitute or defend the DCF assumptions, edit the improvement description to match your own prior model, and rewrite the memo in your own words after reviewing the numbers.
+Student responsibilities before submission: verify every input against its source, replace the placeholder option quote with real data, review the code and results, and rewrite the improvement note and memo in your own words. Figures in the memo are generated from the notebook, but interpretations must be checked by the student.

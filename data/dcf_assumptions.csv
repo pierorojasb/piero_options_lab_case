@@ -1,0 +1,18 @@
+key,value,note
+fy26_revenue_m,67357,Oracle FY2026 10-K
+fy26_operating_income_m,20606,GAAP
+fy26_da_m,8109,cash flow statement
+fy26_capex_m,55663,cash flow statement
+rev_growth_path,0.32|0.28|0.22|0.16|0.12|0.09|0.07,ASSUMPTION FY27-FY33
+op_margin_path,0.31|0.32|0.33|0.34|0.35|0.35|0.35,ASSUMPTION
+capex_pct_rev_path,0.62|0.48|0.36|0.27|0.21|0.17|0.15,ASSUMPTION fading from 83% in FY26
+da_pct_rev_path,0.14|0.17|0.19|0.19|0.18|0.17|0.15,ASSUMPTION
+nwc_pct_delta_rev,0.02,ASSUMPTION
+tax_rate,0.19,ASSUMPTION
+wacc,0.095,ASSUMPTION
+terminal_growth,0.03,ASSUMPTION
+total_debt_m,156189,FY2026
+cash_investments_m,31894,FY2026
+shares_outstanding_m,3023.736,10-Q 2026-09-07
+dilution_factor,1.015,ASSUMPTION
+comps_ev_ebitda,19.0,Siblis 2026-09-30

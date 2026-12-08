@@ -1,21 +1,22 @@
 check,status,detail
-Valid risk-neutral probability 0<p*<1,PASS,p*=0.49232
-No-arbitrage: d < e^((r-q)dt) < u,PASS,"d=0.96644, growth=1.00006, u=1.03472"
-"European call bounds: max(Se^-qT - Ke^-rT, 0) <= C <= Se^-qT",PASS,0.383 <= 28.525 <= 95.471
-"American call bounds: max(S-K,0) <= C_am <= S",PASS,0.000 <= 28.561 <= 97.520
-European put-call parity (CRR European C-P vs S e^-qT - K e^-rT),PASS,gap=-0.00000
-Early exercise: American >= European,PASS,"premium=0.03560 (small: call, yield 2.05%, S<K -> early exercise rarely optimal)"
-Lattice convergence (|V500 - V200| < 0.05),PASS,"V200=28.5627, V500=28.5610"
-Analyst-target horizon alignment (gap < 3 months),PASS,option 12.4m vs targets 12m; targets aged 21-137d
-Bid <= ask,PASS,25.236 <= 26.797
+Early exercise: American >= European (selected style modeled),PASS,premium 0.03560
+"American bounds: max(S-K,0) <= C <= S",PASS,0 <= 28.561 <= 97.52
+Convergence under selected exercise style (|V500-V200| < 0.05),PASS,gap -0.00171
+Analyst-target horizon alignment (gap < 3 months),PASS,option 12.4m vs targets 12m; targets aged 21-137 days
+Independent benchmark: CRR European vs BSM (|diff| < 0.05),PASS,0.01092
+Market quote is real (not placeholder),WARN,PLACEHOLDER
+Valid risk-neutral probability 0<p*<1 (course test),PASS,p*=0.49232
+No-arbitrage d < e^((r-q)dt) < u,PASS,"d=0.96644, u=1.03472"
+European bounds and put-call parity (course tests),PASS,parity residual -5.21e-12
+Bid <= ask,PASS,25.240 <= 26.800
 Rate/vol/yield scaling (decimals),PASS,"r=0.04863, sigma=0.75, q=0.0205"
 "Delta in [0, e^-qT] for long call",PASS,delta=0.6369
 Gamma >= 0 (long option),PASS,gamma=0.00487
-Greek units/scaling disclosed,PASS,delta $/$1; gamma /$1; vega $/vol pt; theta $/day; rho $/1pp
+Greek units and scaling disclosed,PASS,delta $/$1; gamma /$1; vega $/vol pt; theta $/day; rho $/1pp
 Primary Greeks vs BSM central FD (rel diff < 0.5%),PASS,max 0.020%
-"Primary Greeks vs CRR European FD, >=4% bumps (rel diff < 5%)",PASS,max 2.897% (isolates lattice discretization)
-"Primary Greeks vs CRR American FD, >=4% bumps (rel diff < 5%)",PASS,max 4.738% (rho gap is early-exercise optionality; see 5.1)
-Delta-gamma beats delta-only for |dS|<=$10,PASS,see approximation table
-Greeks use same inputs/valuation date as option value,PASS,input hash 870f8afe
+"Primary vs CRR European FD, >=4% bumps (rel diff < 5%)",PASS,max 2.90% (isolates lattice discretization)
+"Primary vs CRR American FD, >=4% bumps (rel diff < 5%)",PASS,max 4.74% (rho gap = early-exercise optionality)
+Delta-gamma beats delta-only for |dS|<=$10,PASS,see 10.3
+One-factor Greek estimates within 5% of full repricing for small shocks,PASS,"max 0.10% (+1 vol pt, 1 day, +25bp)"
+Greeks use same inputs and valuation date as the lattice value,PASS,input hash b1c60e1a
 Per-share vs per-contract distinguished,PASS,contract = 100 shares
-Market quote is real (not synthetic placeholder),WARN,"PLACEHOLDER (synthetic, IV 68%)"

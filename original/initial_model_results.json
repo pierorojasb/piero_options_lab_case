@@ -1,0 +1,156 @@
+{
+  "model": {
+    "company": "Oracle Corporation",
+    "ticker": "ORCL",
+    "valuation_date": "2026-12-04",
+    "spot": 97.52,
+    "strike": 100.0,
+    "maturity_years": 1.035616,
+    "risk_free_rate": 0.04863,
+    "dividend_yield": 0.0205,
+    "volatility": 0.75,
+    "volatility_type": "implied",
+    "option_type": "call",
+    "exercise_style": "american",
+    "lattice_steps": 500,
+    "market_bid": 25.24,
+    "market_ask": 26.8,
+    "dcf_value": 166.97,
+    "comps_value": 137.27,
+    "expiration_date": "2027-12-17",
+    "quote_date": "2026-12-04",
+    "contract_multiplier": 100,
+    "implied_vol_quote": NaN,
+    "volume": NaN,
+    "open_interest": NaN,
+    "quote_status": "PLACEHOLDER",
+    "shares_diluted_m": 3069.1,
+    "net_debt_m": 124295,
+    "market_mid": 26.02
+  },
+  "analyst_targets": [
+    400.0,
+    325.0,
+    323.0,
+    290.0,
+    250.0,
+    240.0,
+    240.0,
+    213.0,
+    210.0,
+    205.0,
+    165.0,
+    145.0,
+    110.0
+  ],
+  "analyst_stats": {
+    "count": 13,
+    "mean": 239.69230769230768,
+    "median": 240.0,
+    "std": 79.95663888986394,
+    "min": 110.0,
+    "max": 400.0
+  },
+  "valuation": {
+    "Current market": 97.52,
+    "Comparable companies": 137.27,
+    "Student DCF": 166.97,
+    "Analyst median": 240.0
+  },
+  "states": [
+    {
+      "state": "Severe bear",
+      "quantile": 0.05,
+      "terminal_price": 131.0,
+      "subjective_weight": 0.1,
+      "option_payoff": 31.0,
+      "weighted_payoff": 3.1
+    },
+    {
+      "state": "Bear",
+      "quantile": 0.25,
+      "terminal_price": 205.0,
+      "subjective_weight": 0.2,
+      "option_payoff": 105.0,
+      "weighted_payoff": 21.0
+    },
+    {
+      "state": "Base",
+      "quantile": 0.5,
+      "terminal_price": 240.0,
+      "subjective_weight": 0.4,
+      "option_payoff": 140.0,
+      "weighted_payoff": 56.0
+    },
+    {
+      "state": "Bull",
+      "quantile": 0.75,
+      "terminal_price": 290.0,
+      "subjective_weight": 0.2,
+      "option_payoff": 190.0,
+      "weighted_payoff": 38.0
+    },
+    {
+      "state": "Tail",
+      "quantile": 0.95,
+      "terminal_price": 354.9999999999999,
+      "subjective_weight": 0.1,
+      "option_payoff": 254.9999999999999,
+      "weighted_payoff": 25.49999999999999
+    }
+  ],
+  "valuation_weighted_expected_payoff": 136.54710552767537,
+  "belief_decomposition": {
+    "weight_zero_payoff": -2.220446049250313e-16,
+    "weight_positive_payoff": 1.0000000000000002,
+    "weighted_terminal_payoff": 143.6,
+    "discount_factor": 0.9508851359865974
+  },
+  "distribution_comparison": {
+    "analyst_log_dispersion": 0.3532771816249569,
+    "crr_horizon_volatility": 0.7632391499392573,
+    "message": "Analyst targets are narrower than the volatility input used by CRR."
+  },
+  "lattice": {
+    "price": 28.56095202434638,
+    "u": 1.0347223112886401,
+    "d": 0.9664428698310399,
+    "p_star": 0.4923208934472597,
+    "dt": 0.002071232
+  },
+  "validation": {
+    "valid_risk_neutral_probability": true,
+    "inside_theoretical_bounds": true,
+    "put_call_parity_pass": true,
+    "convergence_pass": true,
+    "parity_residual": -5.211830966800335e-12,
+    "convergence_gap": -0.0018062797081128679
+  },
+  "convergence": [
+    {
+      "steps": 25,
+      "price": 28.756681495364194
+    },
+    {
+      "steps": 50,
+      "price": 28.483647215053104
+    },
+    {
+      "steps": 100,
+      "price": 28.517720223933054
+    },
+    {
+      "steps": 200,
+      "price": 28.52715883960449
+    },
+    {
+      "steps": 500,
+      "price": 28.525352559896376
+    }
+  ],
+  "comparison": {
+    "Analyst-scenario discounted expected payoff": 136.54710552767537,
+    "CRR risk-neutral lattice value": 28.56095202434638,
+    "Observed market midpoint": 26.02
+  }
+}

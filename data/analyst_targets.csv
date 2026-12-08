@@ -1,14 +1,14 @@
-firm,target_usd,publication_date,horizon_months,rating,source,note
-Guggenheim,400,2026-07-23,12,Buy,investing.com consensus page,stale - pre-dates Dec crash
-Bernstein,325,2026-11-10,12,Buy,investing.com consensus page,
-President Capital,323,2026-11-13,12,n/a,marketscreener.com consensus page,year inferred 2026
-Jefferies,290,2026-09-02,12,Buy,marketscreener.com headline,
-UBS,250,2026-09-11,12,Buy,marketscreener.com headline,
-Goldman Sachs,240,2026-09-14,12,Buy,marketscreener.com headline,raised from 239
-TD Cowen,240,2026-09-01,12,Buy,marketscreener.com headline,
-Stephens,213,2026-11-02,12,Overweight,marketscreener.com headline,upgraded from Equal-weight
-Morgan Stanley,210,2026-09-04,12,Equal-weight,marketscreener.com headline,
-Scotiabank,205,2026-10-29,12,n/a,marketscreener.com headline,cut from 215
-RBC,165,2026-09-11,12,Sector Perform,marketscreener.com headline,
-CLSA,145,2026-07-20,12,Hold,finance.yahoo.com quote page,initiation
-Rothschild Redburn,110,2026-07-20,12,Sell,marketscreener.com headline,
+analyst,target,publication_date,horizon_months,source_name
+Guggenheim,400,2026-07-23,12,"investing.com consensus page; stale, pre-dates Dec selloff"
+Bernstein,325,2026-11-10,12,investing.com consensus page
+President Capital,323,2026-11-13,12,marketscreener.com headline; year inferred 2026
+Jefferies,290,2026-09-02,12,marketscreener.com headline
+UBS,250,2026-09-11,12,marketscreener.com headline
+Goldman Sachs,240,2026-09-14,12,marketscreener.com headline
+TD Cowen,240,2026-09-01,12,marketscreener.com headline
+Stephens,213,2026-11-02,12,marketscreener.com headline
+Morgan Stanley,210,2026-09-04,12,marketscreener.com headline
+Scotiabank,205,2026-10-29,12,marketscreener.com headline
+RBC,165,2026-09-11,12,marketscreener.com headline
+CLSA,145,2026-07-20,12,finance.yahoo.com quote page
+Rothschild Redburn,110,2026-07-20,12,marketscreener.com headline

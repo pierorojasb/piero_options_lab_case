@@ -24,12 +24,10 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: python -m pip install -r requirements.txt
-      - run: python -m ipykernel install --user --name python3
-      - name: Execute analytical notebook (regenerates docs/index.html, outputs/, MEMO.md)
-        working-directory: notebooks
-        run: python -m jupyter nbconvert --to notebook --execute --inplace valuation_option_lab.ipynb --ExecutePreprocessor.timeout=600
-      - name: Verify generated dashboard
-        run: test -s docs/index.html && test -s outputs/results.json
+      - name: Execute analytical notebook
+        run: python -m jupyter nbconvert --to notebook --execute valuation_option_lab.ipynb --output executed.ipynb --ExecutePreprocessor.timeout=300
+      - name: Verify generated dashboard data
+        run: test -s docs/model_results.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
